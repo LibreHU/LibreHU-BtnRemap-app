@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Button remap</string>
+    <string name="app_name">Button remap Beta</string>
     <string name="notif_channel">Steering wheel buttons</string>
     <string name="notif_text">Steering wheel buttons are remapped</string>
     <string name="accessibility_description">Global actions (back, recents, notifications) for the steering wheel buttons and, on a plain Android device, remapping of the hardware keys. Reads key presses only, no screen content.</string>

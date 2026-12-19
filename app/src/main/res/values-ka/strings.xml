@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Georgian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">საჭის ღილაკები</string>
+    <string name="app_name">საჭის ღილაკები Beta</string>
     <string name="notif_channel">საჭის ღილაკები</string>
     <string name="notif_text">საჭის ღილაკები ხელახლაა მინიჭებული</string>
     <string name="accessibility_description">გლობალური მოქმედებები (უკან, ბოლო აპები, შეტყობინებები) საჭის ღილაკებისთვის, ხოლო ჩვეულებრივ Android-ზე — აპარატურული ღილაკების ხელახალი მინიჭება. კითხულობს მხოლოდ ღილაკების დაჭერას და არა ეკრანის შიგთავსს.</string>

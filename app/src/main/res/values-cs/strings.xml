@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Czech translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Ovládání na volantu</string>
+    <string name="app_name">Ovládání na volantu Beta</string>
     <string name="notif_channel">Ovládání na volantu</string>
     <string name="notif_text">Tlačítka na volantu jsou přemapována</string>
     <string name="accessibility_description">Globální akce (zpět, nedávné aplikace, oznámení) pro tlačítka na volantu a na běžném Androidu přemapování hardwarových tlačítek. Čte jen stisky tlačítek, ne obsah obrazovky.</string>

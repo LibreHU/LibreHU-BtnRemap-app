@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Chinese (Traditional) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">方向盤按鍵</string>
+    <string name="app_name">方向盤按鍵 Beta</string>
     <string name="notif_channel">方向盤按鍵</string>
     <string name="notif_text">方向盤按鍵已重新對應</string>
     <string name="accessibility_description">為方向盤按鍵提供全域操作（返回、最近使用的應用程式、通知），在一般 Android 裝置上還可重新對應實體按鍵。只讀取按鍵，不讀取螢幕內容。</string>

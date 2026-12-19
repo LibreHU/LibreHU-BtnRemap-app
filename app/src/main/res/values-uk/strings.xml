@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Ukrainian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Кнопки на кермі</string>
+    <string name="app_name">Кнопки на кермі Beta</string>
     <string name="notif_channel">Кнопки на кермі</string>
     <string name="notif_text">Кнопки на кермі перепризначено</string>
     <string name="accessibility_description">Глобальні дії (назад, нещодавні застосунки, сповіщення) для кнопок на кермі, а на звичайному Android — перепризначення апаратних кнопок. Читає лише натискання кнопок, не вміст екрана.</string>

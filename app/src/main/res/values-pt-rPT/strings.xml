@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Portuguese (Portugal) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Comandos no volante</string>
+    <string name="app_name">Comandos no volante Beta</string>
     <string name="notif_channel">Comandos no volante</string>
     <string name="notif_text">Os comandos no volante estão reatribuídos</string>
     <string name="accessibility_description">Ações globais (voltar, apps recentes, notificações) para os comandos no volante e, num Android comum, reatribuição das teclas físicas. Lê apenas os toques nas teclas, não o conteúdo do ecrã.</string>

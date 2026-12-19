@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Commandes au volant</string>
+    <string name="app_name">Commandes au volant Beta</string>
     <string name="notif_channel">Commandes au volant</string>
     <string name="notif_text">Les commandes au volant sont réaffectées</string>
     <string name="accessibility_description">Actions globales (retour, applis récentes, notifications) pour les commandes au volant et, sur un Android classique, réaffectation des touches matérielles. Lit seulement les appuis de touches, pas le contenu de l\'écran.</string>
