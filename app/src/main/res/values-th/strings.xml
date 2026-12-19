@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Thai translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">ปุ่มบนพวงมาลัย</string>
+    <string name="app_name">ปุ่มบนพวงมาลัย Beta</string>
     <string name="notif_channel">ปุ่มบนพวงมาลัย</string>
     <string name="notif_text">ปุ่มบนพวงมาลัยถูกกำหนดใหม่แล้ว</string>
     <string name="accessibility_description">การทำงานทั่วระบบ (ย้อนกลับ แอปล่าสุด การแจ้งเตือน) สำหรับปุ่มบนพวงมาลัย และบน Android ทั่วไป ใช้กำหนดปุ่มฮาร์ดแวร์ใหม่ อ่านเฉพาะการกดปุ่ม ไม่อ่านเนื้อหาบนหน้าจอ</string>

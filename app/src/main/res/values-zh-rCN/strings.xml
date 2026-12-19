@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Chinese (Simplified) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">方向盘按键</string>
+    <string name="app_name">方向盘按键 Beta</string>
     <string name="notif_channel">方向盘按键</string>
     <string name="notif_text">方向盘按键已重新映射</string>
     <string name="accessibility_description">为方向盘按键提供全局操作（返回、最近应用、通知），在普通 Android 设备上还可重新映射实体按键。只读取按键，不读取屏幕内容。</string>

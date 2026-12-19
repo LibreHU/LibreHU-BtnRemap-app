@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Indonesian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Tombol setir</string>
+    <string name="app_name">Tombol setir Beta</string>
     <string name="notif_channel">Tombol setir</string>
     <string name="notif_text">Tombol setir sudah dipetakan ulang</string>
     <string name="accessibility_description">Tindakan global (kembali, aplikasi terbaru, notifikasi) untuk tombol setir dan, di perangkat Android biasa, pemetaan ulang tombol fisik. Hanya membaca penekanan tombol, bukan isi layar.</string>

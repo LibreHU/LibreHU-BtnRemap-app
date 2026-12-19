@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Romanian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Comenzi pe volan</string>
+    <string name="app_name">Comenzi pe volan Beta</string>
     <string name="notif_channel">Comenzi pe volan</string>
     <string name="notif_text">Comenzile de pe volan sunt reatribuite</string>
     <string name="accessibility_description">Acțiuni globale (înapoi, aplicații recente, notificări) pentru comenzile de pe volan și, pe un Android obișnuit, reatribuirea tastelor fizice. Citește doar apăsările de taste, nu conținutul ecranului.</string>

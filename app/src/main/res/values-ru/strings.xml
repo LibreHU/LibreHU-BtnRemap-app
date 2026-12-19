@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Russian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Кнопки на руле</string>
+    <string name="app_name">Кнопки на руле Beta</string>
     <string name="notif_channel">Кнопки на руле</string>
     <string name="notif_text">Кнопки на руле переназначены</string>
     <string name="accessibility_description">Глобальные действия (назад, недавние приложения, уведомления) для кнопок на руле, а на обычном Android — переназначение аппаратных кнопок. Читает только нажатия кнопок, не содержимое экрана.</string>

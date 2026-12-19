@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Vietnamese translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Nút trên vô lăng</string>
+    <string name="app_name">Nút trên vô lăng Beta</string>
     <string name="notif_channel">Nút trên vô lăng</string>
     <string name="notif_text">Các nút trên vô lăng đã được gán lại</string>
     <string name="accessibility_description">Thao tác toàn cục (quay lại, ứng dụng gần đây, thông báo) cho các nút trên vô lăng và, trên thiết bị Android thông thường, gán lại phím phần cứng. Chỉ đọc lần bấm phím, không đọc nội dung màn hình.</string>
