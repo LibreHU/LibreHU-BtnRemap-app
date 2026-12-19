@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Hindi translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">स्टीयरिंग बटन</string>
+    <string name="app_name">स्टीयरिंग बटन Beta</string>
     <string name="notif_channel">स्टीयरिंग बटन</string>
     <string name="notif_text">स्टीयरिंग व्हील के बटन फिर से असाइन किए गए हैं</string>
     <string name="accessibility_description">स्टीयरिंग व्हील बटनों के लिए ग्लोबल कार्य (वापस, हाल के ऐप, सूचनाएँ) और सामान्य Android डिवाइस पर हार्डवेयर कुंजियों को फिर से असाइन करना। केवल बटन दबाने को पढ़ता है, स्क्रीन की सामग्री नहीं।</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Korean translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">스티어링 휠 버튼</string>
+    <string name="app_name">스티어링 휠 버튼 Beta</string>
     <string name="notif_channel">스티어링 휠 버튼</string>
     <string name="notif_text">스티어링 휠 버튼이 재지정되었습니다</string>
     <string name="accessibility_description">스티어링 휠 버튼용 전역 동작(뒤로, 최근 앱, 알림)과 일반 Android 기기에서의 하드웨어 키 재지정. 키 입력만 읽고 화면 내용은 읽지 않습니다.</string>

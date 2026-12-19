@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Italian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Comandi al volante</string>
+    <string name="app_name">Comandi al volante Beta</string>
     <string name="notif_channel">Comandi al volante</string>
     <string name="notif_text">I comandi al volante sono riassegnati</string>
     <string name="accessibility_description">Azioni globali (indietro, app recenti, notifiche) per i comandi al volante e, su un Android normale, riassegnazione dei tasti fisici. Legge solo la pressione dei tasti, non il contenuto dello schermo.</string>

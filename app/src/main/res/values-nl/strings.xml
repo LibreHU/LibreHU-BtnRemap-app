@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Dutch translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Stuurwielknoppen</string>
+    <string name="app_name">Stuurwielknoppen Beta</string>
     <string name="notif_channel">Stuurwielknoppen</string>
     <string name="notif_text">De stuurwielknoppen zijn opnieuw toegewezen</string>
     <string name="accessibility_description">Globale acties (terug, recente apps, meldingen) voor de stuurwielknoppen en, op een gewoon Android-apparaat, het opnieuw toewijzen van de hardwaretoetsen. Leest alleen toetsaanslagen, geen scherminhoud.</string>
