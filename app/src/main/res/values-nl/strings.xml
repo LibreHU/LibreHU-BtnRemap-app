@@ -46,7 +46,7 @@
     <string name="action_voice">Spraakassistent</string>
     <string name="action_phone">Telefoon</string>
     <string name="ignore_after_on">Toetsen negeren bij het starten: %1$s</string>
-    <string name="ignore_after_on_hint">Na het starten of ontwaken van de autoradio (contact aan): op een Clio 3 stuurt de stuurwielbediening op dat moment vanzelf een SRC-druk, waardoor de bron wisselde.</string>
+    <string name="ignore_after_on_hint">Na het starten of ontwaken van de radio (contact aan). Sommige stuurbedieningen sturen op dat moment zelf een druk op de bronknop, waardoor de bron wisselde.</string>
     <string name="test_open">Toetstestmodus</string>
     <string name="test_title">Toetstest</string>
     <string name="test_hint">Er wordt geen actie uitgevoerd zolang dit scherm open is. Druk op de knoppen (ook twee tegelijk, en lang): elke druk wordt getoond met wat hij zou doen. Tik op een regel om de knop in te stellen (hij wordt aan de lijst toegevoegd als hij er niet in staat).</string>
@@ -71,4 +71,10 @@
     <string name="info_others">Code, bronnen en gegevens van andere projecten</string>
     <string name="info_others_hint">Tik er een aan om de licentie te lezen.</string>
     <string name="info_close">Sluiten</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Terug</string>
+    <string name="kit_options">Opties</string>
+    <string name="kit_on">AAN</string>
+    <string name="kit_off">UIT</string>
+    <string name="kit_page">Pagina %1$d van %2$d</string>
 </resources>

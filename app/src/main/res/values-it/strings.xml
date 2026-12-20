@@ -46,7 +46,7 @@
     <string name="action_voice">Assistente vocale</string>
     <string name="action_phone">Telefono</string>
     <string name="ignore_after_on">Ignora i tasti all\'avvio: %1$s</string>
-    <string name="ignore_after_on_hint">Dopo l\'avvio o il risveglio dell\'autoradio (quadro acceso): su una Clio 3 il comando al volante invia da solo una pressione SRC in quel momento, cambiando la sorgente.</string>
+    <string name="ignore_after_on_hint">Dopo l\'avvio o il risveglio dell\'autoradio (quadro acceso). Alcuni comandi al volante inviano da soli una pressione del tasto Sorgente in quel momento, cambiando la sorgente.</string>
     <string name="test_open">Modalità test dei tasti</string>
     <string name="test_title">Test dei tasti</string>
     <string name="test_hint">Nessuna azione viene eseguita mentre questa schermata è aperta. Premi i pulsanti (anche due insieme, e a lungo): ogni pressione viene mostrata con ciò che farebbe. Tocca una riga per impostare il pulsante (viene aggiunto all\'elenco se non c\'è).</string>
@@ -71,4 +71,10 @@
     <string name="info_others">Codice, risorse e dati di altri progetti</string>
     <string name="info_others_hint">Toccane uno per leggerne la licenza.</string>
     <string name="info_close">Chiudi</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Indietro</string>
+    <string name="kit_options">Opzioni</string>
+    <string name="kit_on">SÌ</string>
+    <string name="kit_off">NO</string>
+    <string name="kit_page">Pagina %1$d di %2$d</string>
 </resources>

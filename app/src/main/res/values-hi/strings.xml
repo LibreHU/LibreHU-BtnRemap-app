@@ -46,7 +46,7 @@
     <string name="action_voice">वॉइस असिस्टेंट</string>
     <string name="action_phone">फ़ोन</string>
     <string name="ignore_after_on">शुरू होने पर बटन अनदेखा करें: %1$s</string>
-    <string name="ignore_after_on_hint">हेड यूनिट के शुरू होने या जागने के बाद (इग्निशन चालू): Clio 3 पर स्टीयरिंग रिमोट उसी समय अपने आप SRC दबाव भेजता है, जिससे स्रोत बदल जाता था।</string>
+    <string name="ignore_after_on_hint">हेड यूनिट के शुरू होने या जागने के बाद (इग्निशन ऑन)। कुछ स्टीयरिंग-व्हील रिमोट उस समय अपने-आप सोर्स बटन दबा देते हैं, जिससे सोर्स बदल जाता था।</string>
     <string name="test_open">बटन परीक्षण मोड</string>
     <string name="test_title">बटन परीक्षण</string>
     <string name="test_hint">यह स्क्रीन खुली रहने तक कोई कार्य नहीं चलता। बटन दबाएँ (दो एक साथ और देर तक भी): हर दबाव इस जानकारी के साथ दिखता है कि वह क्या करता। बटन सेट करने के लिए किसी पंक्ति पर टैप करें (सूची में न हो तो जोड़ दिया जाता है)।</string>
@@ -71,4 +71,10 @@
     <string name="info_others">दूसरी परियोजनाओं का कोड, संसाधन और डेटा</string>
     <string name="info_others_hint">लाइसेंस पढ़ने के लिए किसी एक पर टैप करें।</string>
     <string name="info_close">बंद करें</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">वापस</string>
+    <string name="kit_options">विकल्प</string>
+    <string name="kit_on">चालू</string>
+    <string name="kit_off">बंद</string>
+    <string name="kit_page">पृष्ठ %1$d / %2$d</string>
 </resources>

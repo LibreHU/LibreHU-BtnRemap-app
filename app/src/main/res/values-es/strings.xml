@@ -46,7 +46,7 @@
     <string name="action_voice">Asistente de voz</string>
     <string name="action_phone">Teléfono</string>
     <string name="ignore_after_on">Ignorar las teclas al arrancar: %1$s</string>
-    <string name="ignore_after_on_hint">Tras el arranque o el despertar del autorradio (contacto puesto): en un Clio 3 el mando del volante envía solo una pulsación SRC en ese momento, lo que cambiaba la fuente.</string>
+    <string name="ignore_after_on_hint">Tras el arranque o la reactivación de la radio (contacto puesto). Algunos mandos del volante envían solos una pulsación de la tecla Fuente en ese momento, lo que cambiaba la fuente.</string>
     <string name="test_open">Modo de prueba de teclas</string>
     <string name="test_title">Prueba de teclas</string>
     <string name="test_hint">No se ejecuta ninguna acción mientras esta pantalla está abierta. Pulsa los botones (también dos a la vez, y de forma prolongada): cada pulsación se muestra con lo que haría. Toca una línea para ajustar el botón (se añade a la lista si no está).</string>
@@ -71,4 +71,10 @@
     <string name="info_others">Código, recursos y datos de otros proyectos</string>
     <string name="info_others_hint">Toca uno para leer su licencia.</string>
     <string name="info_close">Cerrar</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Atrás</string>
+    <string name="kit_options">Opciones</string>
+    <string name="kit_on">SÍ</string>
+    <string name="kit_off">NO</string>
+    <string name="kit_page">Página %1$d de %2$d</string>
 </resources>
