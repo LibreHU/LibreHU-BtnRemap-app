@@ -46,7 +46,7 @@
     <string name="action_voice">语音助手</string>
     <string name="action_phone">电话</string>
     <string name="ignore_after_on">启动时忽略按键：%1$s</string>
-    <string name="ignore_after_on_hint">车机启动或唤醒后（点火开启）：在 Clio 3 上，方向盘遥控会在此时自行发送一次 SRC 按键，导致切换音源。</string>
+    <string name="ignore_after_on_hint">主机启动或唤醒后（点火开启）。部分方向盘按键会在此时自行发送一次音源键，导致切换音源。</string>
     <string name="test_open">按键测试模式</string>
     <string name="test_title">按键测试</string>
     <string name="test_hint">此屏幕打开时不会执行任何操作。按下按钮（也可两个同时按、长按）：每次按下都会显示它将执行的操作。点按一行即可设置该按钮（不在列表中时会被添加）。</string>
@@ -71,4 +71,10 @@
     <string name="info_others">其他项目的代码、资源和数据</string>
     <string name="info_others_hint">点按一项查看其许可证。</string>
     <string name="info_close">关闭</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">返回</string>
+    <string name="kit_options">选项</string>
+    <string name="kit_on">开</string>
+    <string name="kit_off">关</string>
+    <string name="kit_page">第 %1$d 页，共 %2$d 页</string>
 </resources>

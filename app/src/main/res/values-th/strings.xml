@@ -46,7 +46,7 @@
     <string name="action_voice">ผู้ช่วยเสียง</string>
     <string name="action_phone">โทรศัพท์</string>
     <string name="ignore_after_on">ไม่สนใจปุ่มตอนเริ่มเครื่อง: %1$s</string>
-    <string name="ignore_after_on_hint">หลังจอติดรถยนต์เริ่มทำงานหรือตื่นจากสลีป (บิดกุญแจ): ใน Clio 3 รีโมตบนพวงมาลัยจะส่งการกด SRC เองในตอนนั้น ทำให้แหล่งเสียงเปลี่ยน</string>
+    <string name="ignore_after_on_hint">หลังจากเครื่องเสียงเปิดหรือตื่น (บิดกุญแจ) รีโมตพวงมาลัยบางรุ่นจะส่งการกดปุ่มแหล่งเสียงเองในตอนนั้น ทำให้แหล่งเสียงเปลี่ยน</string>
     <string name="test_open">โหมดทดสอบปุ่ม</string>
     <string name="test_title">ทดสอบปุ่ม</string>
     <string name="test_hint">ไม่มีการทำงานใดเกิดขึ้นขณะเปิดหน้าจอนี้ กดปุ่มต่าง ๆ (กดสองปุ่มพร้อมกัน และกดค้างด้วย): การกดแต่ละครั้งจะแสดงพร้อมสิ่งที่จะทำ แตะบรรทัดเพื่อตั้งค่าปุ่ม (จะเพิ่มลงในรายการหากยังไม่มี)</string>
@@ -71,4 +71,10 @@
     <string name="info_others">โค้ด ทรัพยากร และข้อมูลจากโครงการอื่น</string>
     <string name="info_others_hint">แตะรายการเพื่ออ่านสัญญาอนุญาต</string>
     <string name="info_close">ปิด</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">กลับ</string>
+    <string name="kit_options">ตัวเลือก</string>
+    <string name="kit_on">เปิด</string>
+    <string name="kit_off">ปิด</string>
+    <string name="kit_page">หน้า %1$d จาก %2$d</string>
 </resources>
